@@ -1,0 +1,37 @@
+.yp-root nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 24px 60px;
+  background: linear-gradient(to bottom, rgba(8,8,8,0.95), transparent);
+  backdrop-filter: blur(4px);
+}
+
+.yp-root .nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px; font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.yp-root .nav-logo span { color: var(--gold); }
+
+.yp-root .nav-links { display: flex; gap: 40px; list-style: none; }
+.yp-root .nav-links a {
+  color: var(--muted); text-decoration: none;
+  font-size: 13px; letter-spacing: 1px; text-transform: uppercase;
+  transition: color 0.2s;
+}
+.yp-root .nav-links a:hover { color: var(--text); }
+
+.yp-root .nav-cta {
+  background: var(--gold); color: var(--black);
+  border: none; padding: 10px 22px; border-radius: 30px;
+  font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 500;
+  cursor: none; letter-spacing: 0.5px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+}
+.yp-root .nav-cta:hover { transform: scale(1.04); box-shadow: 0 0 24px rgba(245,166,35,0.4); }
+
+@media (max-width: 900px) {
+  .yp-root nav { padding: 20px 24px; }
+  .yp-root .nav-links { display: none; }
+}

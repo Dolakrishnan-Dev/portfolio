@@ -1,0 +1,101 @@
+.yp-root {
+    --gold: #F5A623;
+    --gold-light: #FFD166;
+    --gold-dim: rgba(245,166,35,0.15);
+    --black: #080808;
+    --surface: #111111;
+    --surface2: #1A1A1A;
+    --border: rgba(255,255,255,0.07);
+    --text: #F0EDE8;
+    --muted: #777;
+    --radius: 16px;
+
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+    cursor: none;
+    background: var(--black);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  .yp-root::before {
+    content: '';
+    position: fixed; inset: 0; z-index: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    opacity: 0.4;
+  }
+
+  .yp-root .cursor {
+    width: 10px; height: 10px;
+    background: var(--gold);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.15s ease, width 0.2s, height 0.2s;
+    transform: translate(-50%, -50%);
+  }
+
+  .yp-root .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1.5px solid rgba(245,166,35,0.5);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9998;
+    transition: left 0.08s ease, top 0.08s ease, width 0.2s, height 0.2s, border-color 0.2s;
+    transform: translate(-50%, -50%);
+  }
+
+  .yp-root:has(a:hover) .cursor-ring,
+  .yp-root:has(button:hover) .cursor-ring {
+    border-color: var(--gold);
+    width: 50px;
+    height: 50px;
+  }
+
+  .yp-root .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .yp-root .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .yp-root section {
+    padding: 120px 60px;
+    position: relative;
+  }
+
+  .yp-root .section-inner {
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .yp-root .section-eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .yp-root .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4vw, 58px);
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -1px;
+  }
+
+  @media (max-width: 900px) {
+    .yp-root section { padding: 80px 24px; }
+    .yp-root { cursor: auto; }
+    .yp-root .cursor,
+    .yp-root .cursor-ring { display: none; }
+  }

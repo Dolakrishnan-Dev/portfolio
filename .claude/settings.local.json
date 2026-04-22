@@ -3,7 +3,18 @@
     "allow": [
       "Bash(npx tsc *)",
       "Bash(git push *)",
-      "Bash(gh auth *)"
+      "Bash(gh auth *)",
+      "Bash(gh --version)",
+      "PowerShell(gh *)",
+      "Bash(npm install *)",
+      "Bash(cp src/components/* src/portfolio/components/)",
+      "Bash(cp src/assets/* src/portfolio/assets/)",
+      "Bash(cp -r \"C:\\\\Users\\\\DolakrishnanS\\\\yourplayer_space\\\\src\\\\components\\\\.\" \"C:\\\\Users\\\\DolakrishnanS\\\\portfolio\\\\src\\\\youplayer\\\\components\\\\\" && cp -r \"C:\\\\Users\\\\DolakrishnanS\\\\yourplayer_space\\\\src\\\\assets\\\\.\" \"C:\\\\Users\\\\DolakrishnanS\\\\portfolio\\\\src\\\\youplayer\\\\assets\\\\\")",
+      "Bash(cp \"C:\\\\Users\\\\DolakrishnanS\\\\yourplayer_space\\\\src\\\\App.css\" \"C:\\\\Users\\\\DolakrishnanS\\\\portfolio\\\\src\\\\youplayer\\\\App.css\")",
+      "Bash(cp \"C:\\\\Users\\\\DolakrishnanS\\\\yourplayer_space\\\\src\\\\index.css\" \"C:\\\\Users\\\\DolakrishnanS\\\\portfolio\\\\src\\\\youplayer\\\\index.css\")",
+      "Bash(npm run *)",
+      "Bash(rm -rf src/portfolio src/youplayer src/Router.tsx vercel.json)",
+      "Bash(npm uninstall *)"
     ]
   }
 }

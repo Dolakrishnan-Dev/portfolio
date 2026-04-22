@@ -1,0 +1,106 @@
+.pp-root {
+  min-height: 100vh;
+  background: #080808;
+  color: #f0ede8;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.pp-nav {
+  position: sticky; top: 0;
+  padding: 20px 60px;
+  background: rgba(8,8,8,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  display: flex; align-items: center; gap: 16px;
+  z-index: 10;
+}
+
+.pp-nav a {
+  font-size: 13px; color: #777; text-decoration: none;
+  transition: color 0.2s;
+}
+.pp-nav a:hover { color: #f0ede8; }
+
+.pp-nav-divider { color: #333; font-size: 13px; }
+
+.pp-nav-current { font-size: 13px; color: #f0ede8; }
+
+.pp-body {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 72px 60px 120px;
+}
+
+.pp-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(245,166,35,0.1); border: 1px solid rgba(245,166,35,0.25);
+  padding: 5px 14px; border-radius: 30px; margin-bottom: 28px;
+  font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+  color: #F5A623; font-family: 'Space Mono', monospace;
+}
+
+.pp-title {
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 800; letter-spacing: -1px;
+  line-height: 1.1; margin-bottom: 16px;
+  color: #f0ede8;
+}
+
+.pp-meta {
+  font-size: 13px; color: #555; margin-bottom: 56px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.pp-section { margin-bottom: 48px; }
+
+.pp-section h2 {
+  font-size: 18px; font-weight: 700;
+  color: #f0ede8; margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.pp-section p {
+  font-size: 15px; color: #888;
+  line-height: 1.85; margin-bottom: 12px;
+}
+
+.pp-section strong { color: #c8c5c0; font-weight: 600; }
+
+.pp-section ul {
+  list-style: none; margin: 12px 0; padding: 0;
+  display: flex; flex-direction: column; gap: 8px;
+}
+
+.pp-section ul li {
+  font-size: 15px; color: #888; line-height: 1.7;
+  padding-left: 20px; position: relative;
+}
+
+.pp-section ul li::before {
+  content: ''; position: absolute; left: 0; top: 11px;
+  width: 8px; height: 1px; background: #444;
+}
+
+.pp-contact {
+  margin-top: 56px; padding: 32px 36px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+}
+
+.pp-contact p { font-size: 14px; color: #777; margin-bottom: 8px; }
+.pp-contact a { color: #F5A623; text-decoration: none; }
+.pp-contact a:hover { text-decoration: underline; }
+
+.pp-footer {
+  margin-top: 64px; padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 13px; color: #444; font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .pp-nav { padding: 16px 20px; }
+  .pp-body { padding: 48px 20px 80px; }
+}
