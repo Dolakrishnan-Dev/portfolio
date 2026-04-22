@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 
 type Tag = { name: string; hi?: boolean }
 type Project = {
@@ -51,6 +52,7 @@ const PERSONAL: Project[] = [
       { name: 'Media3/ExoPlayer', hi: true }, { name: 'Hilt' },
       { name: 'Room' }, { name: 'DataStore' }, { name: 'Accompanist' },
     ],
+    link: { href: '/yourplayer', label: 'View Project' },
   },
   {
     num: '/02',
@@ -61,7 +63,7 @@ const PERSONAL: Project[] = [
       { name: 'Media3/ExoPlayer' }, { name: 'Room' }, { name: 'MVVM' },
       { name: 'Firebase' }, { name: 'Coil' },
     ],
-    link: { href: 'https://dolakrishnan-dev.github.io/YourMusic/', label: 'View Project' },
+    link: { href: '/yourmusic', label: 'View Project' },
   },
 ]
 
@@ -80,12 +82,12 @@ function ProjectItem({ project }: { project: Project }) {
           ))}
         </div>
         {project.link && (
-          <a href={project.link.href} target="_blank" rel="noreferrer" className="proj-link">
+          <Link to={project.link.href} className="proj-link">
             {project.link.label}
             <svg width="11" height="11" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
               <path d="M7 17L17 7M7 7h10v10" />
             </svg>
-          </a>
+          </Link>
         )}
       </div>
       <div className="proj-num-big">{project.num}</div>
